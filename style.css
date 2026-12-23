@@ -1,0 +1,58 @@
+/* ===== General Styles ===== */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+nav {
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+nav a {
+    text-decoration: none;
+    color: #234a75;
+    margin: 0 8px;
+}
+
+h1, h2 {
+    color: #234a75;
+}
+
+/* ===== Campus Tables ===== */
+.table-wrap { 
+    overflow-x: auto; 
+    margin-bottom: 40px;
+}
+
+.campus-table { 
+    width: 100%; 
+    border-collapse: collapse; 
+}
+
+.campus-table th, 
+.campus-table td {
+    border: 1px solid #b0b0b0; 
+    padding: 10px;
+    text-align: left;
+}
+
+.campus-table th { 
+    background: #234a75; 
+    color: white; 
+}
+
+.campus-table tbody tr:nth-child(even) { 
+    background: #edf3f8; 
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: left;
+}
