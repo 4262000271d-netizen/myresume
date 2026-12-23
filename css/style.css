@@ -56,3 +56,31 @@ caption {
     margin-bottom: 10px;
     text-align: left;
 }
+
+
+/* ===== Campus Tables ===== */
+.table-wrap {
+    overflow-x: auto;
+}
+
+.campus-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.campus-table th,
+.campus-table td {
+    border: 1px solid #b0b0b0;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+.campus-table th {
+    background: #234a75;
+    color: white;
+}
+
+.campus-table tbody tr:nth-child(even) {
+    background: #edf3f8;
+}
